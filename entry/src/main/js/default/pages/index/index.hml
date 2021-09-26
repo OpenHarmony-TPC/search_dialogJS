@@ -1,0 +1,37 @@
+<div class="container">
+    <div class="btn-div">
+        <button type="capsule" value="普通列表搜索框" class="btn" onclick="showDialog1"></button>
+        <button type="capsule" value="Logo列表搜索框" class="btn" onclick="showDialog2"></button>
+        <button type="capsule" value="网络加载搜索框" class="btn" onclick="showDialog3"></button>
+    </div>
+    <dialog id="dialog" class="dialog-layout" oncancel="cancelDialog">
+        <div class="dialog-div">
+            <search id="search" class="search" onchange="onChangeListener" />
+            <text class="search-text">Search…</text>
+            <div class=".loading-div">
+                <image id="loadingImg" src="/common/images/loading.gif" class="{{this.loadingStyle}}"></image>
+            </div>
+            <div class="list-div">
+                <list class="todo-wraper" divider="false" indexer="false" scrolleffect="fade"
+                      scrollpage="true" scrollbar="off">
+                    <list-item for="{{ (index, value) in changeList }}" class="todo-item"
+                               grab:click="{{ onItemClick(value, index) }}">
+                        <div class="list-item-layout">
+                            <block if="{{ value.isShow }}">
+                                <image id="imgId" class="item-img" src="{{ value.imgUrl }}"></image>
+                            </block>
+                            <div class="div-text-content">
+                                <div id="textDiv" class="div-text" for="{{ (index, val) in value.list }}">
+                                    <text style="font-size : 16px;
+                                            height : 100%;
+                                            align-content : space-between;color:{{val.isRed}};">{{ val.str }}</text>
+                                </div>
+                            </div>
+
+                        </div>
+                    </list-item>
+                </list>
+            </div>
+        </div>
+    </dialog>
+</div>

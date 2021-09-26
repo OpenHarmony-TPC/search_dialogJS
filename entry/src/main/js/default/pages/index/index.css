@@ -1,0 +1,144 @@
+.container {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.btn-div {
+    flex-direction: column;
+    align-content: center;
+    justify-content: center;
+}
+
+.btn {
+    width: 100%;
+    margin-left: 20%;
+    margin-right: 20%;
+    height: 45px;
+    margin-top: 15px;
+}
+
+.title {
+    font-size: 40px;
+    color: #000000;
+    opacity: 0.9;
+}
+
+.container {
+    flex-direction: column;
+}
+
+.dialog-bg-black {
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    background-color: #66000000;
+    display: grid;
+}
+
+.dialog-layout {
+    flex-direction: column;
+    position: absolute;
+    width: 80%;
+    height: 100%;
+    margin-top: 20px;
+    margin-bottom: 50px;
+    background-color: #fff;
+    border-radius: 8px;
+    display: flex;
+}
+
+.search {
+    width: 100%;
+    height: 45px;
+    margin-top: 15px;
+    margin-left: 15px;
+    margin-right: 15px;
+    display: flex;
+}
+
+.search-text {
+    height: 40px;
+    font-size: 14px;
+    margin-left: 25px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    display: none;
+}
+
+.dialog-div {
+    width: 100%;
+    height: 100%;
+    flex-direction: column;
+}
+
+.container-center {
+    center-x: 0px;
+    width: 100%;
+    justify-content: center;
+}
+
+.loading-div {
+    height: 30px;
+    center-x: 0px;
+    width: 100%;
+    justify-content: center;
+}
+
+.loading-hide {
+    width: 20px;
+    height: 20px;
+    margin-top: 5px;
+    display: none;
+    object-fit: cover;
+    margin-left: 45%;
+}
+
+.loading-show {
+    width: 20px;
+    margin-top: 5px;
+    height: 20px;
+    display: grid;
+    object-fit: cover;
+    margin-left: 45%;
+}
+
+.todo-wraper {
+    width: 100%;
+    height: 100%;
+    flex-direction: column;
+}
+
+.list-item-layout {
+    height: 50px;
+    margin-left: 10px;
+    margin-right: 20px;
+    justify-content: flex-start;
+    flex-direction: row;
+}
+
+.item-img {
+    height: 40px;
+    width: 40px;
+    margin-top: 5px;
+    margin-left: 5px;
+    object-fit: contain;
+}
+
+.todo-title {
+    font-size: 16px;
+    height: 100%;
+    align-content: space-between;
+}
+
+.div-text-content {
+    margin-left: 10px;
+    text-align: left;
+    justify-content: center;
+}
+
+.div-text {
+    flex-direction: row;
+    text-align: left;
+    justify-content: center;
+}
